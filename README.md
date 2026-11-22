@@ -143,34 +143,28 @@ GitHub repository updates.
 
 ---
 
-# 🧠 Deep Learning Projects
+## SmartHire - An AI Platform 
 
-A collection of machine learning and deep learning projects focused on
-neural networks, predictive modeling, and model evaluation.
+An AI-powered mock interview platform built using Python, Streamlit, and Large Language Models (LLMs) to simulate technical interviews, evaluate candidate responses, and generate personalized feedback and performance reports.
 
 ### 🔬 Areas Covered
 
-- Artificial Neural Networks
-- Convolutional Neural Networks
-- Feedforward Neural Networks
-- Classification
-- Prediction
-- Data preprocessing
-- Model training
-- Model evaluation
-- Performance analysis
-- 
-### 🛠️ Tech Stack
+- AI-Powered Mock Interviews
+- Large Language Models (LLMs)
+- Prompt Engineering
+- AI-Based Answer Evaluation
+- Automated Interview Scoring
+- Technical Question Generation
+- Topic-wise Interview Practice
+- Personalized Feedback Generation
+- Interview Performance Analysis
+- Automated Report Generation
+- Interactive Dashboard Development
+- LLM Integration using Ollama
+
+🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Neural Networks](https://img.shields.io/badge/Neural%20Networks-FF6F00?style=for-the-badge&logo=ai&logoColor=white)
-![RNN](https://img.shields.io/badge/RNN-4CAF50?style=for-the-badge&logo=python&logoColor=white)
-![ANN](https://img.shields.io/badge/ANN-4CAF50?style=for-the-badge&logo=python&logoColor=white)
-![CNN](https://img.shields.io/badge/CNN-8A2BE2?style=for-the-badge&logo=tensorflow&logoColor=white)
-![FNN](https://img.shields.io/badge/FNN-2196F3?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LSTM](https://img.shields.io/badge/LSTM-F7931E?style=for-the-badge&logo=LSTM&logoColor=white)
-
 
 ---
 
