@@ -209,7 +209,7 @@ Through these projects, the following technical areas are being practiced:
 ### 🗄️ Databases
 
 - PostgreSQL
-- MysSQL
+- MySQL
 - MongoDB
 
 ### 🤖 AI / ML
