@@ -200,11 +200,10 @@ Through these projects, the following technical areas are being practiced:
 
 ### 🌐 Web Development
 
-- Django
-- Flask
 - Claude
 - Streamlit
-- FastAPI
+- AntiGravity
+- Firebase
 - REST APIs
 
 ### 🗄️ Databases
